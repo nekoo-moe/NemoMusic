@@ -14,7 +14,7 @@ workspace = true
 image = { version = "=0.25.10", default-features = false, features = ["png"] }
 serde_json.workspace = true
 # WebView2 window (Windows) and its event loop. Pinned exactly (tech.md, Sign-in window).
-wry = { version = "=0.57.2", default-features = false }
+wry = { version = "=0.57.3", default-features = false }
 tao = { version = "=0.37.2" }
 
 # Linux: the webview is WebKitGTK (`os-webview`). It is attached to tao's GTK box, so the
