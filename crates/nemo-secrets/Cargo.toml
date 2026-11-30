@@ -14,7 +14,7 @@ workspace = true
 nemo-core.workspace = true
 # OS credential store (tech.md, Credential store row). `keyring-core` is the store API; the
 # backend is per platform below.
-keyring-core = { version = "=1.0.1", default-features = false }
+keyring-core = { version = "=1.1.0", default-features = false }
 
 # Windows Credential Manager.
 [target.'cfg(windows)'.dependencies]
