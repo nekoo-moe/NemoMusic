@@ -26,7 +26,7 @@ nemo-secrets.workspace = true
 nemo-integrations.workspace = true
 # The sign-in window, run in its own process as `nemo-app --signin` (tech.md, Sign-in window).
 nemo-signin = { path = "../nemo-signin" }
-tokio = { version = "=1.54.1", default-features = false, features = ["rt-multi-thread", "time"] }
+tokio = { version = "=1.54.2", default-features = false, features = ["rt-multi-thread", "time"] }
 nemo-ui = { workspace = true, features = ["gui"] }
 # The native folder dialog for `Add a folder` (tech.md, Folder picker). Linux uses the XDG desktop
 # portal (`gtk3` cannot be used: rfd 0.18 needs gtk-sys 0.19 and wry already links gtk-sys 0.18,
