@@ -13,7 +13,7 @@ workspace = true
 [dependencies]
 nemo-core.workspace = true
 thiserror.workspace = true
-tokio = { version = "=1.54.1", default-features = false, features = ["rt-multi-thread", "time"] }
+tokio = { version = "=1.54.2", default-features = false, features = ["rt-multi-thread", "time"] }
 
 [dev-dependencies]
-tokio = { version = "=1.54.1", default-features = false, features = ["rt", "macros"] }
+tokio = { version = "=1.54.2", default-features = false, features = ["rt", "macros"] }
