@@ -14,7 +14,7 @@ workspace = true
 nemo-core.workspace = true
 thiserror.workspace = true
 tracing.workspace = true
-tracing-subscriber = { version = "=0.3.23", default-features = false, features = ["fmt", "std"] }
+tracing-subscriber = { version = "=0.3.24", default-features = false, features = ["fmt", "std"] }
 serde.workspace = true
 serde_json.workspace = true
 nemo-audio.workspace = true
